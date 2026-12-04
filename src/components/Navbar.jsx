@@ -62,7 +62,7 @@ export default function Navbar() {
             <Link to="/about" className="hidden sm:flex items-center pl-space-xs" title={BRAND.artistName}>
               <img
                 alt={BRAND.artistName}
-                className="w-8 h-8 rounded-full object-cover ring-2 ring-primary-container"
+                className="w-8 h-8 rounded-full object-cover object-top ring-2 ring-primary-container"
                 src={ASSETS.artistAvatar}
               />
             </Link>

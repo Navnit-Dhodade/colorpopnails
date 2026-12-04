@@ -12,14 +12,11 @@ export const BRAND = {
 
 export const ASSETS = {
   logo: 'https://lh3.googleusercontent.com/aida/ALJJyrBMt4nIx67pLc0Agy6zB5grIjew_GFRg0m3q4dtDO2reKyUVDxLVFEOtRQOy26to3Not5oLARlz-VYPSur8aAU_yXG5XBxb9tafiE-b7AmbjsJR_vnbubgHBRcFzI_KYx6wFimKPmzmcDP5jTN9Z6L_lzJdp3n7ZgnPR2P24CtHU9q8I_siQPVjaZN5m9KwLbcsMDOveQ8Sbwvgh5-1RarbD2vv5Powt1ubIweGtbHclA',
-  artistAvatar:
-    'https://lh3.googleusercontent.com/aida-public/AB6AXuBGNlaLWOW6eVcJHJ5g_jO5daLoSwDM48nrPNSiuDUnvRhhbrpMTNnDe_S3F1byqIjONk5R03YddSiAgPxsgHpi-ceqk0R1N8GvJBMsGkGDGCCpQ7q0xjkh0iyl9XWtVefC4IEZVeFeKEnHKOUFvhEyp_cZJbU6m5gf7Dyhv95PacVGspxTQf5gn-xiX6lnfSd6B_L0qxd76iEUj_V6dVQtlYYXKt1oiH1jImo8jaCn',
+  artistAvatar: '/images/kiran-sawant-portrait.jpg',
   heroPortrait:
     'https://lh3.googleusercontent.com/aida-public/AB6AXuARna4X_6QHpry51CZu8mcr4B2AaLhlWrKTa2izg4yCUbR9F-6wLrzqKN3HequmxxjYb_dfeNxCaeAlnrCjFUN7Ukt2ztqKOA4iQd4UAJqWgh_uJYSdhBYjhNZqcY6dUZs4eL-F3hbKK_yXAsEorFoIcVc1pBRMZx-WQycthkG6R6_Os-5nKaWgkijrxVM0INXoczq7jfPWr49vW-bgL5vw3GGg8ZqApoIGFRRdUzjp',
-  artistPortrait:
-    'https://lh3.googleusercontent.com/aida-public/AB6AXuBn29WsZYKCUh-TkVoGhj7UzqNwc1OzJHEJ4u51V9l5GUD0iTiwEozF9lVfluSntdKK8o4C4S467VXNL5DlY9oxP4cS6jnwEnqLB7Yv9hfNOn7q2iXgtsjyUk3DEhXaIRxdm7jmSqdDu2ZCU3AMl2FJ_pO0tR8T-V6grZvWwjLei3dcd5tMfFLq14uua-oMECN9nyGOLDSrorCs5lz5M73mAX-xbuDF6m4gS6CDy8iw',
-  aboutHeroPortrait:
-    'https://lh3.googleusercontent.com/aida-public/AB6AXuDXo_eGgPcK_Nyc0SLOFRjc2hJeEb41N_PFGi936lmbMx_1FS3xaqKNNCoJfTTCSvvNaT-4VOwY_ioMWyC--tp1aFZgZHendLRhRmZdao9bDFNVzHhbQk56LkrCOH-oRDrW97Q8bZY42b5c7O_Zo761GG7mRrlxy2cc1ptvzbbvPyTwKxoEw5XnOqoPDhUtJGtTDIB5vinrZ2U_wLTSnhvlHh73M2F-53lZEhv6CkRH',
+  artistPortrait: '/images/kiran-sawant-portrait.jpg',
+  aboutHeroPortrait: '/images/kiran-sawant-portrait.jpg',
   nailFrench: '/images/nail-french.png',
   nailChrome: '/images/nail-chrome.png',
   nail3DFloral: '/images/nail-3d-floral.png',

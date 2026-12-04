@@ -193,7 +193,7 @@ export default function HomePage() {
               <div className="relative mx-auto max-w-sm lg:max-w-none">
                 <div className="aspect-[4/5] rounded-3xl overflow-hidden shadow-[0_16px_40px_rgba(53,39,43,0.10)] bg-surface-container">
                   <img
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-top"
                     alt={`Portrait of artist ${BRAND.artistName}`}
                     src={ASSETS.artistPortrait}
                   />
